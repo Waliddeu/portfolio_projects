@@ -1,0 +1,1 @@
+python -m PyInstaller --clean --onedir --noupx --windowed --name "WalidWatermark" --add-data "LaylaThuluth.ttf;." --add-data "OFL.txt;." --collect-all arabic_reshaper --collect-all bidi watermark_tool.py
