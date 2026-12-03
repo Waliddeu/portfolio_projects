@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cool Beans</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-md site-nav" aria-label="Main">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#top">Cool Beans</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainMenu">
+          <ul class="navbar-nav ms-auto align-items-md-center gap-md-2">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item my-2 my-md-0 ms-md-2"><a class="btn btn-cafe px-4" href="#visit">Visit us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero text-center">
+      <div class="container">
+        <p class="eyebrow">Your quiet corner</p>
+        <h1>Slow coffee,<br><em>productive days.</em></h1>
+        <p class="lead intro mx-auto my-4">Settle into the calm at Cool Beans. Focus for as long as you like, and find friendly company whenever you want it.</p>
+        <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+          <a class="btn btn-cafe btn-lg px-5 py-3" href="#visit">Plan your visit</a>
+          <a class="btn btn-ghost btn-lg px-5 py-3" href="#menu">Explore the menu</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Amenities">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="glass feature h-100 text-center p-4">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.8 16a5 5 0 0 1 6.4 0M12 19.5h.01"/></svg></span>
+              <h2 class="h3">Fast wifi</h2>
+              <p class="mb-0">1 Gbps, free for every guest.</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="glass feature h-100 text-center p-4">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v6M15 2v6M6 8h12v3a6 6 0 0 1-12 0zM12 17v5"/></svg></span>
+              <h2 class="h3">Power sockets</h2>
+              <p class="mb-0">20 sockets, so your day never runs flat.</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="glass feature h-100 text-center p-4">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11V6a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v5M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v6H3zM6 19v2M18 19v2"/></svg></span>
+              <h2 class="h3">Quiet seating</h2>
+              <p class="mb-0">Soft corners made for study, reading and deep work.</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="glass feature h-100 text-center p-4">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8 0 0 1-12.4 7.1L3 20l1.6-4.7A8 8 0 1 1 21 11.5z"/></svg></span>
+              <h2 class="h3">Good company</h2>
+              <p class="mb-0">Warm people to chat with when you feel like a break.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="eyebrow">About us</p>
+          <h2>Quiet when you need it,<br>company when you want it</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6">
+            <article class="glass h-100 p-4 p-lg-5">
+              <h3>The quiet room</h3>
+              <p class="mb-0">Low voices, warm light and a seat that lets you stay. Open your laptop or your book and lose track of time.</p>
+            </article>
+          </div>
+          <div class="col-12 col-md-6">
+            <article class="glass h-100 p-4 p-lg-5">
+              <h3>The shared table</h3>
+              <p class="mb-0">Pull up a chair when you are ready to talk. Swap ideas, meet a neighbour or simply enjoy an easy conversation.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="eyebrow">Gallery</p>
+          <h2>Take a look inside</h2>
+        </div>
+        <div class="gallery">
+          <button type="button" class="btn btn-cafe slider-btn slider-prev" data-slide="-1" aria-label="Previous photo">&#8249;</button>
+          <button type="button" class="btn btn-cafe slider-btn slider-next" data-slide="1" aria-label="Next photo">&#8250;</button>
+        <div class="slider" id="slider" tabindex="0" role="region" aria-label="Cafe photos, scroll sideways for more">
+          <figure class="slide glass">
+            <img src="https://images.unsplash.com/photo-1770739538932-433941c1267e?auto=format&amp;fit=crop&amp;w=1000&amp;h=750&amp;q=75" alt="Cafe interior with tables and chairs" loading="lazy">
+            <figcaption>Room to settle in</figcaption>
+          </figure>
+          <figure class="slide glass">
+            <img src="https://images.unsplash.com/photo-1790749870680-9f1918813d91?auto=format&amp;fit=crop&amp;w=1000&amp;h=750&amp;q=75" alt="Four people talking over coffee at a wooden table" loading="lazy">
+            <figcaption>Good conversation</figcaption>
+          </figure>
+          <figure class="slide glass">
+            <img src="https://images.unsplash.com/photo-1777372307561-38fbe6a2eb02?auto=format&amp;fit=crop&amp;w=1000&amp;h=750&amp;q=75" alt="Coffee counter with an espresso machine and cups" loading="lazy">
+            <figcaption>At the counter</figcaption>
+          </figure>
+          <figure class="slide glass">
+            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&amp;fit=crop&amp;w=1000&amp;h=750&amp;q=75" alt="Barista pouring latte art" loading="lazy">
+            <figcaption>Poured with care</figcaption>
+          </figure>
+          <figure class="slide glass">
+            <img src="https://images.unsplash.com/photo-1721277000438-488066df7ac8?auto=format&amp;fit=crop&amp;w=1000&amp;h=750&amp;q=75" alt="Cup of coffee and a croissant on a wooden table" loading="lazy">
+            <figcaption>Something sweet</figcaption>
+          </figure>
+        </div>
+        </div>
+        <p class="credit text-center mt-3 mb-0">Photos from <a href="https://unsplash.com">Unsplash</a>: clement proust, Vitaly Gariev, Haberdoedas, Fahmi Fakhrudin, Fajar Imani Firdaus</p>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="eyebrow">Menu</p>
+          <h2>Made to be savoured</h2>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-12 col-md-6 col-lg-5">
+            <div class="glass h-100 p-4">
+              <h3>Drinks</h3>
+              <ul class="menu-list list-unstyled mb-0">
+                <li><strong>Espresso</strong><span>Rich, deep and full of character.</span></li>
+                <li><strong>Cappuccino</strong><span>Velvety foam over a bold shot.</span></li>
+                <li><strong>Tea</strong><span>A gentle pot for long afternoons.</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-5">
+            <div class="glass h-100 p-4">
+              <h3>Food</h3>
+              <ul class="menu-list list-unstyled mb-0">
+                <li><strong>Croissant</strong><span>Golden, buttery and flaky.</span></li>
+                <li><strong>Sandwich</strong><span>A hearty bite to keep you going.</span></li>
+                <li><strong>Cake slice</strong><span>A sweet reward for work well done.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="visit">
+      <div class="container">
+        <div class="glass text-center p-4 p-md-5">
+          <p class="eyebrow">Visit us</p>
+          <h2 class="mb-4">Your seat is waiting</h2>
+          <div class="row g-4 justify-content-center mb-4">
+            <div class="col-12 col-sm-6 col-lg-4">
+              <h3>Opening hours</h3>
+              <p class="mb-0">Monday to Friday: 8am - 8pm<br>Saturday and Sunday: 9am - 6pm</p>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4">
+              <h3>Address</h3>
+              <address class="mb-0">Store-address 10<br>61-572 Poznan</address>
+            </div>
+          </div>
+          <a class="btn btn-cafe btn-lg px-5 py-3" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer text-center py-5" id="contact">
+    <div class="container">
+      <h2>Cool Beans</h2>
+      <p class="mb-0">Phone: <a class="contact-link" href="tel:+48123456789">+48 12 345 6789</a><br>Email: <a class="contact-link" href="mailto:support@coolbeans.com">support@coolbeans.com</a></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const slider = document.getElementById('slider');
+    document.querySelectorAll('[data-slide]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const slide = slider.querySelector('.slide');
+        const step = slide.offsetWidth + parseFloat(getComputedStyle(slider).columnGap);
+        slider.scrollBy({ left: step * Number(button.dataset.slide) });
+      });
+    });
+  </script>
+</body>
+</html>

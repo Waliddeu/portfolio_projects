@@ -1,0 +1,319 @@
+:root {
+  --espresso: #35221a;
+  --roast: #62402c;
+  --gold: #f5c67e;
+  --gold-light: #ffe2b0;
+  --copper: #de8a4a;
+  --cream: #fff8ee;
+  --muted: #f0dfca;
+  --serif: "Cormorant Garamond", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  --bs-body-color: var(--cream);
+  --bs-body-bg: var(--espresso);
+  font-family: "Jost", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+
+/* Warm, lamp-lit backdrop that the glass boxes blur */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(232, 146, 78, 0.6), transparent 42%),
+    radial-gradient(circle at 88% 42%, rgba(255, 208, 134, 0.38), transparent 40%),
+    radial-gradient(circle at 25% 85%, rgba(184, 86, 58, 0.6), transparent 48%),
+    linear-gradient(160deg, var(--roast), var(--espresso) 70%);
+}
+
+h1, h2, h3 {
+  font-family: var(--serif);
+  font-weight: 600;
+  color: var(--cream);
+}
+
+h2 {
+  font-size: clamp(2rem, 4.5vw, 3rem);
+}
+
+h3 {
+  font-size: 1.6rem;
+  color: var(--gold-light);
+}
+
+.eyebrow {
+  margin-bottom: 0.5rem;
+  color: var(--gold);
+  font-size: 0.8rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.intro {
+  max-width: 36rem;
+  color: var(--muted);
+}
+
+/* Keeps section headings visible below the sticky navbar */
+section[id], footer[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+/* ---------- Navigation ---------- */
+.site-nav {
+  background: rgba(58, 37, 27, 0.82);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(224, 179, 115, 0.25);
+}
+
+.site-nav .navbar-brand {
+  font-family: var(--serif);
+  font-size: 1.75rem;
+  color: var(--gold-light);
+}
+
+.site-nav .nav-link {
+  color: var(--cream);
+  letter-spacing: 0.04em;
+}
+
+.site-nav .nav-link:hover {
+  color: var(--gold);
+}
+
+/* ---------- Buttons ---------- */
+.btn-cafe,
+.btn-ghost {
+  border-radius: 50rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.btn-cafe {
+  --bs-btn-color: var(--espresso);
+  --bs-btn-border-width: 0;
+  --bs-btn-hover-color: var(--espresso);
+  --bs-btn-active-color: var(--espresso);
+  background: linear-gradient(135deg, var(--gold-light), var(--gold) 55%, #e6a25f);
+  box-shadow: 0 8px 26px rgba(224, 179, 115, 0.4);
+}
+
+.btn-cafe:hover,
+.btn-cafe:active {
+  box-shadow: 0 12px 34px rgba(224, 179, 115, 0.6);
+}
+
+.btn-ghost {
+  --bs-btn-color: var(--gold-light);
+  --bs-btn-border-color: var(--gold);
+  --bs-btn-border-width: 2px;
+  --bs-btn-hover-color: var(--espresso);
+  --bs-btn-hover-bg: var(--gold-light);
+  --bs-btn-hover-border-color: var(--gold-light);
+  --bs-btn-active-color: var(--espresso);
+  --bs-btn-active-bg: var(--gold);
+  --bs-btn-active-border-color: var(--gold);
+  background-color: rgba(224, 179, 115, 0.1);
+}
+
+.btn-cafe:hover,
+.btn-ghost:hover {
+  transform: translateY(-2px);
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--cream);
+  outline-offset: 3px;
+}
+
+/* ---------- Layout ---------- */
+.hero {
+  padding: clamp(4rem, 12vw, 9rem) 0 clamp(3rem, 8vw, 6rem);
+}
+
+.hero h1 {
+  font-size: clamp(2.75rem, 8vw, 5.75rem);
+  line-height: 1.05;
+}
+
+.hero h1 em {
+  color: var(--gold);
+}
+
+.section {
+  padding: clamp(2.5rem, 6vw, 5rem) 0;
+}
+
+/* ---------- Glass boxes ---------- */
+.glass {
+  background: linear-gradient(145deg, rgba(255, 240, 218, 0.2), rgba(255, 240, 218, 0.08));
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid rgba(243, 211, 160, 0.24);
+  border-radius: 1.5rem;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.feature {
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.feature:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+}
+
+.feature p,
+.menu-list span {
+  color: var(--muted);
+}
+
+.icon {
+  display: inline-grid;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: rgba(224, 179, 115, 0.16);
+  border: 1px solid rgba(224, 179, 115, 0.4);
+  color: #fff;
+}
+
+.icon svg {
+  width: 1.9rem;
+  height: 1.9rem;
+}
+
+.menu-list li {
+  padding: 0.9rem 0;
+  border-top: 1px solid rgba(243, 211, 160, 0.18);
+}
+
+.menu-list strong {
+  display: block;
+  font-weight: 500;
+}
+
+/* ---------- Photo slider ---------- */
+.slider {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding: 0.5rem 0.25rem 1.25rem;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+
+.slide {
+  flex: 0 0 100%;
+  margin: 0;
+  padding: 0.75rem;
+  scroll-snap-align: start;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.slide img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+.slide figcaption {
+  padding-top: 0.75rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+@media (min-width: 768px) {
+  .slide {
+    flex-basis: calc((100% - 1.5rem) / 2);
+  }
+}
+
+@media (min-width: 992px) {
+  .slide {
+    flex-basis: calc((100% - 3rem) / 3);
+  }
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* Side padding leaves room for the arrows */
+.gallery {
+  position: relative;
+  padding: 0 3.25rem;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0 0 0.3rem;
+  font-size: 2rem;
+  line-height: 1;
+  translate: 0 -50%;
+}
+
+.slider-prev {
+  left: 0;
+}
+
+.slider-next {
+  right: 0;
+}
+
+.btn-cafe.slider-btn {
+  position: absolute;
+}
+
+.credit,
+.credit a {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.site-footer {
+  background: rgba(38, 24, 17, 0.75);
+  border-top: 1px solid rgba(224, 179, 115, 0.25);
+  color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html, .slider {
+    scroll-behavior: auto;
+  }
+
+  .btn-cafe, .btn-ghost, .feature {
+    transition: none;
+  }
+}
+
+.contact-link {
+  color: var(--gold-light);
+  text-underline-offset: 0.2em;
+}
+
+.contact-link:hover {
+  color: var(--gold);
+}
